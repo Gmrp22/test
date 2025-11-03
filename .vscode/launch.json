@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Next.js: Debug Server",
+      "type": "node",
+      "request": "launch",
+      // 💡 1. Ejecuta el script "dev" definido en tu package.json
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      // 💡 2. Next.js usará automáticamente el Inspector de Node.js
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    }
+    // Opcional: Puedes añadir una segunda configuración para depurar el Cliente (Browser)
+    // ,{
+    //   "name": "Next.js: Debug Client",
+    //   "type": "chrome",
+    //   "request": "launch",
+    //   "url": "http://localhost:3000",
+    //   "webRoot": "${workspaceFolder}"
+    // }
+  ]
+}
