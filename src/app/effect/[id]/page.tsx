@@ -6,9 +6,15 @@ export default  function UseEffectTest({ params }: { params: { id: string }; }) 
 const { id } = params;
 
   useEffect(() => {
-    fetch(`https://pokeapi.co/api/v2/pokemon/${parseInt(id)}`)
+    const abortController = new AbortController();
+
+    fetch(`https://pokeapi.co/api/v2/pokemon/${parseInt(id)}`, { signal: abortController.signal })
       .then(res => res.json())
       .then(setData);
+
+    return () => {
+      abortController.abort();
+    }
   }, [id]);
 
 
