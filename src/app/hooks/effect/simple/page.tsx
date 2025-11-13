@@ -68,7 +68,7 @@ const CardComponet = (props:Object) => {
     </div>
   );
 };
-};
+
 
 export default EffectPage;
 

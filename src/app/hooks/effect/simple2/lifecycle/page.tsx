@@ -89,3 +89,7 @@ export default function EffectPage() {
         </>
     );
 }
+
+//[] effect runs once on mount
+//[var] effect runs on mount and when var changes
+//no deps effect runs on every render
